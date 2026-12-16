@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T20:03:59.886762",
-  "total_tracked": 346,
+  "generated_at": "2026-12-16T06:18:29.054112",
+  "total_tracked": 336,
   "top_matches_count": 50,
   "matches": [
     {
@@ -17,11 +17,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:29.120376",
+      "scraped_at": "2026-12-16T06:01:17.205003",
       "id": "20bf2bbb708b83f8",
-      "first_seen": "2026-12-15T20:03:59.873537",
+      "first_seen": "2026-12-16T06:18:29.038648",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873537"
+      "last_seen": "2026-12-16T06:18:29.038649"
     },
     {
       "title": "Principal Technical Program Manager, AFT Outbound & Flow",
@@ -37,11 +37,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:29.120436",
+      "scraped_at": "2026-12-16T06:01:17.205072",
       "id": "240d109895dc7788",
-      "first_seen": "2026-12-15T20:03:59.873567",
+      "first_seen": "2026-12-16T06:18:29.038685",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873567"
+      "last_seen": "2026-12-16T06:18:29.038685"
     },
     {
       "title": "Principal Technical Program Manager, PaySec, StoreSec",
@@ -57,11 +57,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:29.121259",
+      "scraped_at": "2026-12-16T06:01:17.205992",
       "id": "fd7ffa025dd82667",
-      "first_seen": "2026-12-15T20:03:59.873835",
+      "first_seen": "2026-12-16T06:18:29.039005",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873836"
+      "last_seen": "2026-12-16T06:18:29.039005"
     },
     {
       "title": "Senior Technical Program Manager",
@@ -77,11 +77,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:38.130746",
+      "scraped_at": "2026-12-16T06:01:26.101546",
       "id": "e2b8c621840e217f",
-      "first_seen": "2026-12-15T20:03:59.874664",
+      "first_seen": "2026-12-16T06:18:29.039963",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874664"
+      "last_seen": "2026-12-16T06:18:29.039963"
     },
     {
       "title": "Senior Program Manager, RBS : Cost to Serve",
@@ -97,11 +97,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:47.253424",
+      "scraped_at": "2026-12-16T06:01:35.149352",
       "id": "4d0d533d950ddef9",
-      "first_seen": "2026-12-15T20:03:59.874976",
+      "first_seen": "2026-12-16T06:18:29.040321",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874976"
+      "last_seen": "2026-12-16T06:18:29.040322"
     },
     {
       "title": "Senior Program Manager, Technical",
@@ -117,11 +117,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:47.254249",
+      "scraped_at": "2026-12-16T06:01:35.150037",
       "id": "fea5010d29ce9edb",
-      "first_seen": "2026-12-15T20:03:59.875059",
+      "first_seen": "2026-12-16T06:18:29.040427",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.875060"
+      "last_seen": "2026-12-16T06:18:29.040427"
     },
     {
       "title": "Senior Program Manager, Technical",
@@ -137,11 +137,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:47.256172",
+      "scraped_at": "2026-12-16T06:01:35.151779",
       "id": "4a66bac6227814b9",
-      "first_seen": "2026-12-15T20:03:59.875317",
+      "first_seen": "2026-12-16T06:18:29.040744",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.875317"
+      "last_seen": "2026-12-16T06:18:29.040745"
     },
     {
       "title": "Senior Program Manager, RBS BQA",
@@ -157,11 +157,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:23.422038",
+      "scraped_at": "2026-12-16T06:02:10.978360",
       "id": "99c836ce5c3a9049",
-      "first_seen": "2026-12-15T20:03:59.876531",
+      "first_seen": "2026-12-16T06:18:29.042152",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876532"
+      "last_seen": "2026-12-16T06:18:29.042152"
     },
     {
       "title": "Principal Technical Program Manager, Strategic programs, PRISM, Last Mile Delivery Tech",
@@ -177,31 +177,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:32.475156",
+      "scraped_at": "2026-12-16T06:02:19.994265",
       "id": "ada93ce19730361a",
-      "first_seen": "2026-12-15T20:03:59.877200",
+      "first_seen": "2026-12-16T06:18:29.042919",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.877200"
-    },
-    {
-      "title": "Senior Program Manager, Analytics, AOP (Analytics Operations and Programs)",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-program-manager-analytics-aop-analytics-operations-and-programs-at-amazon-4497808928",
-      "source": "linkedin",
-      "description": "",
-      "salary_text": "",
-      "posted_date": "2026-12-09",
-      "company_origin": "",
-      "experience_level": "",
-      "is_expat_role": false,
-      "match_score": 65.0,
-      "tags": [],
-      "scraped_at": "2026-12-15T19:48:27.979440",
-      "id": "d30244685264b8c7",
-      "first_seen": "2026-12-15T20:03:59.881014",
-      "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.881015"
+      "last_seen": "2026-12-16T06:18:29.042919"
     },
     {
       "title": "Senior Solution Architect / Delivery Manager",
@@ -217,11 +197,11 @@
       "is_expat_role": false,
       "match_score": 65.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:27.982598",
+      "scraped_at": "2026-12-16T06:03:32.165839",
       "id": "aff7c94750302231",
-      "first_seen": "2026-12-15T20:03:59.881193",
+      "first_seen": "2026-12-16T06:18:29.048123",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.881194"
+      "last_seen": "2026-12-16T06:18:29.048124"
     },
     {
       "title": "Meet Principal Technical Program Manager and Musician, MeravPrincipal Technical Program Manager Merav is responsible for everything related to the management of effective work processes in the development group -- and she is also a particularly talented musician and bassist!Wednesday, May 07, 2025CultureIsrael",
@@ -239,11 +219,11 @@
       "tags": [
         "tier2_us_global_tech"
       ],
-      "scraped_at": "2026-12-15T19:55:27.633534",
+      "scraped_at": "2026-12-16T06:10:04.333147",
       "id": "a92738e010cf3383",
-      "first_seen": "2026-12-15T20:03:59.882359",
+      "first_seen": "2026-12-16T06:18:29.048974",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.882359"
+      "last_seen": "2026-12-16T06:18:29.048975"
     },
     {
       "title": "Senior Program Manager",
@@ -259,31 +239,11 @@
       "is_expat_role": false,
       "match_score": 63.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.092573",
+      "scraped_at": "2026-12-16T06:01:08.189197",
       "id": "16a5c1431d327f7b",
-      "first_seen": "2026-12-15T20:03:59.873091",
+      "first_seen": "2026-12-16T06:18:29.038124",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873091"
-    },
-    {
-      "title": "Senior Program Manager",
-      "company": "Philips",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-program-manager-at-philips-4499347496",
-      "source": "linkedin",
-      "description": "",
-      "salary_text": "",
-      "posted_date": "2026-12-09",
-      "company_origin": "",
-      "experience_level": "",
-      "is_expat_role": false,
-      "match_score": 63.0,
-      "tags": [],
-      "scraped_at": "2026-12-15T19:47:23.424604",
-      "id": "4b53daff916f3732",
-      "first_seen": "2026-12-15T20:03:59.876803",
-      "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876804"
+      "last_seen": "2026-12-16T06:18:29.038125"
     },
     {
       "title": "Sr. Program Manager, ROW HCP",
@@ -299,11 +259,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.090640",
+      "scraped_at": "2026-12-16T06:01:08.187519",
       "id": "d63b29b4574592e6",
-      "first_seen": "2026-12-15T20:03:59.872468",
+      "first_seen": "2026-12-16T06:18:29.037479",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872468"
+      "last_seen": "2026-12-16T06:18:29.037479"
     },
     {
       "title": "Sr. Program Manager, Brand Protections",
@@ -319,11 +279,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.090714",
+      "scraped_at": "2026-12-16T06:01:08.187589",
       "id": "43b540b82f5618f0",
-      "first_seen": "2026-12-15T20:03:59.872515",
+      "first_seen": "2026-12-16T06:18:29.037513",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872516"
+      "last_seen": "2026-12-16T06:18:29.037514"
     },
     {
       "title": "Hardware Program Manager | Compliance & Regulatory program manager, EMC | 5 to 8 Years | Bangalore",
@@ -339,11 +299,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.091605",
+      "scraped_at": "2026-12-16T06:01:08.188363",
       "id": "269410ed39c2a98d",
-      "first_seen": "2026-12-15T20:03:59.872791",
+      "first_seen": "2026-12-16T06:18:29.037799",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872791"
+      "last_seen": "2026-12-16T06:18:29.037799"
     },
     {
       "title": "Program Manager, Communities & Events - Intuit India Strategy & Operations",
@@ -359,11 +319,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.092044",
+      "scraped_at": "2026-12-16T06:01:08.188777",
       "id": "3a9691e24263eadf",
-      "first_seen": "2026-12-15T20:03:59.872941",
+      "first_seen": "2026-12-16T06:18:29.037976",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872941"
+      "last_seen": "2026-12-16T06:18:29.037977"
     },
     {
       "title": "Technical Program Manager III, AWS Infra Supply Chain Automation",
@@ -379,11 +339,31 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:29.120638",
+      "scraped_at": "2026-12-16T06:01:17.205286",
       "id": "dc63e0c58553f1d5",
-      "first_seen": "2026-12-15T20:03:59.873596",
+      "first_seen": "2026-12-16T06:18:29.038721",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873597"
+      "last_seen": "2026-12-16T06:18:29.038721"
+    },
+    {
+      "title": "Program Manager II, Integrated Fleet Actions and Systems",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/program-manager-ii-integrated-fleet-actions-and-systems-at-google-4501832320",
+      "source": "linkedin",
+      "description": "",
+      "salary_text": "",
+      "posted_date": "2026-12-15",
+      "company_origin": "",
+      "experience_level": "",
+      "is_expat_role": false,
+      "match_score": 55.0,
+      "tags": [],
+      "scraped_at": "2026-12-16T06:01:17.207810",
+      "id": "8c96396ad0f252dd",
+      "first_seen": "2026-12-16T06:18:29.039487",
+      "seen_count": 1,
+      "last_seen": "2026-12-16T06:18:29.039487"
     },
     {
       "title": "Technical Program Manager III, External Fulfilment",
@@ -399,11 +379,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:38.128551",
+      "scraped_at": "2026-12-16T06:01:26.099077",
       "id": "55f851037a38fb1e",
-      "first_seen": "2026-12-15T20:03:59.874387",
+      "first_seen": "2026-12-16T06:18:29.039600",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874387"
+      "last_seen": "2026-12-16T06:18:29.039601"
     },
     {
       "title": "Technical Program Manager, Alexa AI Developer Tech",
@@ -419,11 +399,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:38.128744",
+      "scraped_at": "2026-12-16T06:01:26.099374",
       "id": "98baf7d2e5ad734d",
-      "first_seen": "2026-12-15T20:03:59.874414",
+      "first_seen": "2026-12-16T06:18:29.039634",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874415"
+      "last_seen": "2026-12-16T06:18:29.039635"
     },
     {
       "title": "Technical Program Manager - Product Operations",
@@ -439,11 +419,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:38.129313",
+      "scraped_at": "2026-12-16T06:01:26.099991",
       "id": "901a2e8e20556ce6",
-      "first_seen": "2026-12-15T20:03:59.874472",
+      "first_seen": "2026-12-16T06:18:29.039741",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874472"
+      "last_seen": "2026-12-16T06:18:29.039741"
     },
     {
       "title": "Technical Program Manager, Product Ops Digitization",
@@ -459,11 +439,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:38.131789",
+      "scraped_at": "2026-12-16T06:01:26.102601",
       "id": "53ae4ecd778661bd",
-      "first_seen": "2026-12-15T20:03:59.874863",
+      "first_seen": "2026-12-16T06:18:29.040172",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.874863"
+      "last_seen": "2026-12-16T06:18:29.040173"
     },
     {
       "title": "SAP Project Program Associate Director",
@@ -479,11 +459,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:47.254322",
+      "scraped_at": "2026-12-16T06:01:35.150107",
       "id": "5cd147b1cd8491d9",
-      "first_seen": "2026-12-15T20:03:59.875086",
+      "first_seen": "2026-12-16T06:18:29.040461",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.875086"
+      "last_seen": "2026-12-16T06:18:29.040461"
     },
     {
       "title": "HR Consultant (Delivery Lead N2 Japanese Bilingual)",
@@ -499,11 +479,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:05.327937",
+      "scraped_at": "2026-12-16T06:01:52.990954",
       "id": "9d1f265672f43167",
-      "first_seen": "2026-12-15T20:03:59.875720",
+      "first_seen": "2026-12-16T06:18:29.041174",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.875720"
+      "last_seen": "2026-12-16T06:18:29.041174"
     },
     {
       "title": "Technical Program Manager, AI Products, ISM Product Operations",
@@ -519,31 +499,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:14.365538",
+      "scraped_at": "2026-12-16T06:02:02.005496",
       "id": "d4da502e122ce872",
-      "first_seen": "2026-12-15T20:03:59.876316",
+      "first_seen": "2026-12-16T06:18:29.041889",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876316"
-    },
-    {
-      "title": "Technical Program Manager",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://in.linkedin.com/jobs/view/technical-program-manager-at-google-4493756404",
-      "source": "linkedin",
-      "description": "",
-      "salary_text": "",
-      "posted_date": "2026-12-14",
-      "company_origin": "",
-      "experience_level": "",
-      "is_expat_role": false,
-      "match_score": 55.0,
-      "tags": [],
-      "scraped_at": "2026-12-15T19:47:14.365606",
-      "id": "3a774b3f8c82923a",
-      "first_seen": "2026-12-15T20:03:59.876343",
-      "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876344"
+      "last_seen": "2026-12-16T06:18:29.041889"
     },
     {
       "title": "Sr. Technical Program Manager, Denied Party Screening, AWS Compliance & Security Assurance",
@@ -559,11 +519,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:14.365982",
+      "scraped_at": "2026-12-16T06:02:02.005896",
       "id": "a31da3de5841a479",
-      "first_seen": "2026-12-15T20:03:59.876372",
+      "first_seen": "2026-12-16T06:18:29.041926",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876373"
+      "last_seen": "2026-12-16T06:18:29.041926"
     },
     {
       "title": "Sr Tech Infra Program Manager, DCPD",
@@ -579,11 +539,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:23.422272",
+      "scraped_at": "2026-12-16T06:02:10.978511",
       "id": "3fd194613a0f524c",
-      "first_seen": "2026-12-15T20:03:59.876561",
+      "first_seen": "2026-12-16T06:18:29.042186",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876561"
+      "last_seen": "2026-12-16T06:18:29.042187"
     },
     {
       "title": "Sr. Program Manager, Abuse Prevention",
@@ -599,11 +559,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:47:23.422420",
+      "scraped_at": "2026-12-16T06:02:10.978657",
       "id": "19b20ca288014d6b",
-      "first_seen": "2026-12-15T20:03:59.876619",
+      "first_seen": "2026-12-16T06:18:29.042264",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.876619"
+      "last_seen": "2026-12-16T06:18:29.042265"
     },
     {
       "title": "Technical Program Manager, AI Ops Integration",
@@ -619,11 +579,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:09.098226",
+      "scraped_at": "2026-12-16T06:02:55.821251",
       "id": "8c87cb57e45c8596",
-      "first_seen": "2026-12-15T20:03:59.880020",
+      "first_seen": "2026-12-16T06:18:29.046432",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.880021"
+      "last_seen": "2026-12-16T06:18:29.046433"
     },
     {
       "title": "Technical Program Manager, Alexa AI Developer Tech",
@@ -639,11 +599,31 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:09.098502",
+      "scraped_at": "2026-12-16T06:02:55.821546",
       "id": "bb623ac9ac779817",
-      "first_seen": "2026-12-15T20:03:59.880048",
+      "first_seen": "2026-12-16T06:18:29.046466",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.880049"
+      "last_seen": "2026-12-16T06:18:29.046467"
+    },
+    {
+      "title": "Technical Program Manager",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/technical-program-manager-at-google-4493756404",
+      "source": "linkedin",
+      "description": "",
+      "salary_text": "",
+      "posted_date": "2026-12-14",
+      "company_origin": "",
+      "experience_level": "",
+      "is_expat_role": false,
+      "match_score": 55.0,
+      "tags": [],
+      "scraped_at": "2026-12-16T06:02:55.821618",
+      "id": "3a774b3f8c82923a",
+      "first_seen": "2026-12-16T06:18:29.046499",
+      "seen_count": 1,
+      "last_seen": "2026-12-16T06:18:29.046500"
     },
     {
       "title": "AI Squad Lead",
@@ -659,11 +639,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:09.100572",
+      "scraped_at": "2026-12-16T06:02:55.823800",
       "id": "b2aa5690b8bc4ce8",
-      "first_seen": "2026-12-15T20:03:59.880303",
+      "first_seen": "2026-12-16T06:18:29.046809",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.880304"
+      "last_seen": "2026-12-16T06:18:29.046810"
     },
     {
       "title": "AI Squad Lead",
@@ -679,11 +659,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:09.100822",
+      "scraped_at": "2026-12-16T06:02:55.824008",
       "id": "4647b79266feef3f",
-      "first_seen": "2026-12-15T20:03:59.880387",
+      "first_seen": "2026-12-16T06:18:29.046879",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.880388"
+      "last_seen": "2026-12-16T06:18:29.046880"
     },
     {
       "title": "Program Manager, Demand & Capacity Planning, GO-AI GCW",
@@ -699,11 +679,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:18.503602",
+      "scraped_at": "2026-12-16T06:03:05.101629",
       "id": "fe75783d22e5ed1d",
-      "first_seen": "2026-12-15T20:03:59.880589",
+      "first_seen": "2026-12-16T06:18:29.047132",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.880589"
+      "last_seen": "2026-12-16T06:18:29.047133"
     },
     {
       "title": "Program Manager, AI Enablement",
@@ -719,11 +699,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:37.356849",
+      "scraped_at": "2026-12-16T06:03:22.860439",
       "id": "0a7c34decbe90145",
-      "first_seen": "2026-12-15T20:03:59.881221",
+      "first_seen": "2026-12-16T06:18:29.047615",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.881222"
+      "last_seen": "2026-12-16T06:18:29.047616"
     },
     {
       "title": "AI Squad Lead",
@@ -739,11 +719,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:46.617588",
+      "scraped_at": "2026-12-16T06:03:22.864092",
       "id": "b70c4d3a822690e2",
-      "first_seen": "2026-12-15T20:03:59.881476",
+      "first_seen": "2026-12-16T06:18:29.047793",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.881476"
+      "last_seen": "2026-12-16T06:18:29.047794"
     },
     {
       "title": "Program Manager, Demand & Capacity Planning, GO-AI GCW",
@@ -759,11 +739,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:48:56.088867",
+      "scraped_at": "2026-12-16T06:03:49.985642",
       "id": "1ca1bc0f02aff50f",
-      "first_seen": "2026-12-15T20:03:59.881830",
+      "first_seen": "2026-12-16T06:18:29.048418",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.881830"
+      "last_seen": "2026-12-16T06:18:29.048418"
     },
     {
       "title": "Process Program Manager",
@@ -779,11 +759,11 @@
       "is_expat_role": false,
       "match_score": 55.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:49:05.354990",
+      "scraped_at": "2026-12-16T06:03:49.987887",
       "id": "f1eeb8a6d4f24904",
-      "first_seen": "2026-12-15T20:03:59.882066",
+      "first_seen": "2026-12-16T06:18:29.048591",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.882067"
+      "last_seen": "2026-12-16T06:18:29.048592"
     },
     {
       "title": "Principal Program Manager",
@@ -799,11 +779,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.089012",
+      "scraped_at": "2026-12-16T06:01:08.185959",
       "id": "314285d894f9faa6",
-      "first_seen": "2026-12-15T20:03:59.871944",
+      "first_seen": "2026-12-16T06:18:29.036846",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.871945"
+      "last_seen": "2026-12-16T06:18:29.036847"
     },
     {
       "title": "Principal Program Manager",
@@ -819,11 +799,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.089098",
+      "scraped_at": "2026-12-16T06:01:08.186045",
       "id": "0e35a28bd14dc163",
-      "first_seen": "2026-12-15T20:03:59.871981",
+      "first_seen": "2026-12-16T06:18:29.036889",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.871981"
+      "last_seen": "2026-12-16T06:18:29.036890"
     },
     {
       "title": "Senior Staff Technical Program Manager",
@@ -839,11 +819,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.089254",
+      "scraped_at": "2026-12-16T06:01:08.186196",
       "id": "ee11c4d975c99ee5",
-      "first_seen": "2026-12-15T20:03:59.872015",
+      "first_seen": "2026-12-16T06:18:29.036928",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872015"
+      "last_seen": "2026-12-16T06:18:29.036929"
     },
     {
       "title": "Senior Trust & Assurance Program Manager - Confluent",
@@ -859,11 +839,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.089332",
+      "scraped_at": "2026-12-16T06:01:08.186283",
       "id": "0d0819432af930e4",
-      "first_seen": "2026-12-15T20:03:59.872047",
+      "first_seen": "2026-12-16T06:18:29.036966",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872047"
+      "last_seen": "2026-12-16T06:18:29.036967"
     },
     {
       "title": "Senior Technical Customer Program Manager - AI Datacenter",
@@ -879,11 +859,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.089879",
+      "scraped_at": "2026-12-16T06:01:08.186793",
       "id": "bd795aa596313372",
-      "first_seen": "2026-12-15T20:03:59.872185",
+      "first_seen": "2026-12-16T06:18:29.037125",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872186"
+      "last_seen": "2026-12-16T06:18:29.037126"
     },
     {
       "title": "Senior Technical Customer Program Manager - AI Datacenter",
@@ -899,11 +879,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.090180",
+      "scraped_at": "2026-12-16T06:01:08.187085",
       "id": "446828349ba5ef4b",
-      "first_seen": "2026-12-15T20:03:59.872281",
+      "first_seen": "2026-12-16T06:18:29.037256",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872282"
+      "last_seen": "2026-12-16T06:18:29.037257"
     },
     {
       "title": "Sr Principal Program Manager",
@@ -919,11 +899,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.090400",
+      "scraped_at": "2026-12-16T06:01:08.187309",
       "id": "57bb8798afe5bf0e",
-      "first_seen": "2026-12-15T20:03:59.872376",
+      "first_seen": "2026-12-16T06:18:29.037370",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872377"
+      "last_seen": "2026-12-16T06:18:29.037371"
     },
     {
       "title": "Lead Program Manager",
@@ -939,11 +919,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.090476",
+      "scraped_at": "2026-12-16T06:01:08.187380",
       "id": "c097550b195c23d0",
-      "first_seen": "2026-12-15T20:03:59.872406",
+      "first_seen": "2026-12-16T06:18:29.037405",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872406"
+      "last_seen": "2026-12-16T06:18:29.037406"
     },
     {
       "title": "Senior Technical Program Manager",
@@ -959,11 +939,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.091677",
+      "scraped_at": "2026-12-16T06:01:08.188430",
       "id": "f06acef22e8e51a8",
-      "first_seen": "2026-12-15T20:03:59.872820",
+      "first_seen": "2026-12-16T06:18:29.037834",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872821"
+      "last_seen": "2026-12-16T06:18:29.037835"
     },
     {
       "title": "Senior Business Operations Manager (Intuit India Strategy & Operations)",
@@ -979,11 +959,11 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.092118",
+      "scraped_at": "2026-12-16T06:01:08.188848",
       "id": "3d4a3448ed410c94",
-      "first_seen": "2026-12-15T20:03:59.872971",
+      "first_seen": "2026-12-16T06:18:29.038012",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.872972"
+      "last_seen": "2026-12-16T06:18:29.038013"
     },
     {
       "title": "Senior Technical Program Manager",
@@ -999,11 +979,31 @@
       "is_expat_role": false,
       "match_score": 45.0,
       "tags": [],
-      "scraped_at": "2026-12-15T19:46:20.092791",
+      "scraped_at": "2026-12-16T06:01:08.189413",
       "id": "1a35b5c53320e60d",
-      "first_seen": "2026-12-15T20:03:59.873179",
+      "first_seen": "2026-12-16T06:18:29.038242",
       "seen_count": 1,
-      "last_seen": "2026-12-15T20:03:59.873180"
+      "last_seen": "2026-12-16T06:18:29.038243"
+    },
+    {
+      "title": "Lead Program Manager, Finance Transformation",
+      "company": "Veeam Software",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/lead-program-manager-finance-transformation-at-veeam-software-4492123534",
+      "source": "linkedin",
+      "description": "",
+      "salary_text": "",
+      "posted_date": "2026-12-10",
+      "company_origin": "",
+      "experience_level": "",
+      "is_expat_role": false,
+      "match_score": 45.0,
+      "tags": [],
+      "scraped_at": "2026-12-16T06:01:08.189619",
+      "id": "2eaffbd097bca680",
+      "first_seen": "2026-12-16T06:18:29.038323",
+      "seen_count": 1,
+      "last_seen": "2026-12-16T06:18:29.038323"
     }
   ]
 }
